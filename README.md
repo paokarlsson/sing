@@ -37,6 +37,9 @@ js/data/samples.js      orgelsamplingar (laddas först när ljudet startar)
 js/data/karaoke.js      låtlistan i karaoken
 js/data/<låt>.js        karaoketext med tider per ord (Whisper)
 audio/                  ljudfiler till karaoken
+icons/                  appikonen (icon.svg är källan, PNG:erna renderas ur den)
+manifest.webmanifest    gör sidan installerbar som webapp
+sw.js                   service worker: nätverk först, cache som reserv offline
 ```
 
 Rutter: `#/` (start), `#/psalmspelaren`, `#/mic-till-midi`, `#/karaoke`. De gamla
