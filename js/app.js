@@ -107,3 +107,6 @@ document.querySelector('.skip').addEventListener('click', ev => {
 window.addEventListener('hashchange', onRouteChange);
 
 onRouteChange();
+
+// Service workern gör appen installerbar och låter den starta offline (sw.js).
+if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
